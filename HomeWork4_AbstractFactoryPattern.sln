@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HomeWork4_AbstractFactoryPattern", "HomeWork4_AbstractFactoryPattern\HomeWork4_AbstractFactoryPattern.csproj", "{779091C0-38C1-44CB-9DC2-E363346F375B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{779091C0-38C1-44CB-9DC2-E363346F375B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{779091C0-38C1-44CB-9DC2-E363346F375B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{779091C0-38C1-44CB-9DC2-E363346F375B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{779091C0-38C1-44CB-9DC2-E363346F375B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D62F6381-9BFE-409B-B863-397816B59402}
+	EndGlobalSection
+EndGlobal
